@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ej1 - Cambiar el texto de un encabezado</title>
+  <link rel="stylesheet" href="css/style.css">
+ <script>
+    function cambiarTexto() {
+      document.getElementById("titulo").innerText = "Meeenti-Mentas, qué buenas son!";
+    }
+  </script>
+</head>
+<!------------------------------------------------------------------------------------>
+<body>
+  <header>
+    <h1>Ejercicio 1</h1>
+    <nav>
+      <a href="index.html"> Inicio</a> |
+      <a href="ejercicio1.html">1</a> 
+      <a href="ejercicio2.html">2</a> 
+      <a href="ejercicio3.html">3</a> 
+      <a href="ejercicio4.html">4</a> 
+      <a href="ejercicio5.html">5</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2 id="titulo">Página original</h2>
+    <button onclick="cambiarTexto()">Cambiar texto</button>
+  </main>
+</body>
+</html>
